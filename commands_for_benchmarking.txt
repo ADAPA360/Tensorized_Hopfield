@@ -1,0 +1,129 @@
+
+Run it with:
+python hopfield_benchmark.py --profile smoke --suite all --output-dir ./smoke_out --print-summary
+
+For the default production run:
+python hopfield_benchmark.py --profile standard --suite all --output-dir ./hopfield_benchmark_out --plots --print-summary
+
+For closer historical reproduction against the 1982 paper:
+python hopfield_benchmark.py --profile paper --suite classical --output-dir ./hopfield_1982_reproduction --plots --print-summary
+
+
+
+
+Results: 
+
+C:\Users\ali_z\ANU AI\tensorized_hopfield>python hopfield_benchmark.py --profile smoke --suite all --output-dir ./smoke_out --print-summary
+[benchmark] running classical_memory_stability...
+[benchmark] memory_stability_1982_fig2_like: ok (0.051s)
+[benchmark] running classical_basin_of_attraction...
+[benchmark] basin_of_attraction_corrupted_cues: ok (0.148s)
+[benchmark] running classical_random_attractors...
+[benchmark] random_start_attractor_classification: ok (0.049s)
+[benchmark] running classical_close_memory_confusion...
+[benchmark] close_memory_confusion_fusion: ok (0.059s)
+[benchmark] running classical_clipped_synapses...
+[benchmark] clipped_binary_synapses: ok (0.166s)
+[benchmark] running classical_symmetric_vs_asymmetric_dynamics...
+[benchmark] symmetric_vs_asymmetric_random_dynamics: ok (0.045s)
+[benchmark] running classical_familiarity_overload...
+[benchmark] familiarity_recognition_overload: ok (0.188s)
+[benchmark] running modern_attention_equivalence...
+[benchmark] attention_equivalence_direct_softmax_qkv: ok (0.002s)
+[benchmark] running modern_one_update_retrieval...
+[benchmark] one_update_retrieval_capacity_sweep: ok (0.005s)
+[benchmark] running modern_separation_error...
+[benchmark] separation_dependent_retrieval_error: ok (0.003s)
+[benchmark] running modern_fixed_point_regimes...
+[benchmark] global_metastable_single_pattern_regimes: ok (0.001s)
+[benchmark] running tensorized_dense_vs_tt_consistency...
+[benchmark] dense_vs_tensortrain_consistency: ok (0.007s)
+[benchmark] running tensorized_vs_classical_binary_cues...
+[benchmark] modern_tensorized_identity_vs_classical_binary_cues: ok (1.430s)
+[benchmark] artifacts:
+  - summary_json: C:\Users\ali_z\ANU AI\tensorized_hopfield\smoke_out\benchmark_summary.json
+  - records_jsonl: C:\Users\ali_z\ANU AI\tensorized_hopfield\smoke_out\benchmark_records.jsonl
+  - metrics_csv: C:\Users\ali_z\ANU AI\tensorized_hopfield\smoke_out\benchmark_metrics.csv
+  - report_md: C:\Users\ali_z\ANU AI\tensorized_hopfield\smoke_out\benchmark_report.md
+[benchmark] completed: ok=13 skipped=0 failed=0
+{
+  "elapsed_s": 2.2358893999480642,
+  "failed": 0,
+  "ok": 13,
+  "paths": {
+    "metrics_csv": "C:\\Users\\ali_z\\ANU AI\\tensorized_hopfield\\smoke_out\\benchmark_metrics.csv",
+    "records_jsonl": "C:\\Users\\ali_z\\ANU AI\\tensorized_hopfield\\smoke_out\\benchmark_records.jsonl",
+    "report_md": "C:\\Users\\ali_z\\ANU AI\\tensorized_hopfield\\smoke_out\\benchmark_report.md",
+    "summary_json": "C:\\Users\\ali_z\\ANU AI\\tensorized_hopfield\\smoke_out\\benchmark_summary.json"
+  },
+  "records": 13,
+  "skipped": 0,
+  "version": "hopfield-benchmark-v1.0-production"
+}
+
+C:\Users\ali_z\ANU AI\tensorized_hopfield>python hopfield_benchmark.py --profile standard --suite all --output-dir ./hopfield_benchmark_out --plots --print-summary
+[benchmark] running classical_memory_stability...
+[benchmark] memory_stability_1982_fig2_like: ok (1.007s)
+[benchmark] running classical_basin_of_attraction...
+[benchmark] basin_of_attraction_corrupted_cues: ok (11.958s)
+[benchmark] running classical_random_attractors...
+[benchmark] random_start_attractor_classification: ok (1.006s)
+[benchmark] running classical_close_memory_confusion...
+[benchmark] close_memory_confusion_fusion: ok (0.300s)
+[benchmark] running classical_clipped_synapses...
+[benchmark] clipped_binary_synapses: ok (0.574s)
+[benchmark] running classical_symmetric_vs_asymmetric_dynamics...
+[benchmark] symmetric_vs_asymmetric_random_dynamics: ok (0.867s)
+[benchmark] running classical_familiarity_overload...
+[benchmark] familiarity_recognition_overload: ok (3.879s)
+[benchmark] running modern_attention_equivalence...
+[benchmark] attention_equivalence_direct_softmax_qkv: ok (0.004s)
+[benchmark] running modern_one_update_retrieval...
+[benchmark] one_update_retrieval_capacity_sweep: ok (0.404s)
+[benchmark] running modern_separation_error...
+[benchmark] separation_dependent_retrieval_error: ok (0.014s)
+[benchmark] running modern_fixed_point_regimes...
+[benchmark] global_metastable_single_pattern_regimes: ok (0.001s)
+[benchmark] running tensorized_dense_vs_tt_consistency...
+[benchmark] dense_vs_tensortrain_consistency: ok (0.024s)
+[benchmark] running tensorized_vs_classical_binary_cues...
+
+C:\Users\ali_z\ANU AI\tensorized_hopfield>python hopfield_benchmark.py --profile paper --suite classical --output-dir ./hopfield_1982_reproduction --plots --print-summary
+[benchmark] running classical_memory_stability...
+[benchmark] memory_stability_1982_fig2_like: ok (2.701s)
+[benchmark] running classical_basin_of_attraction...
+[benchmark] basin_of_attraction_corrupted_cues: ok (153.357s)
+[benchmark] running classical_random_attractors...
+[benchmark] random_start_attractor_classification: ok (12.875s)
+[benchmark] running classical_close_memory_confusion...
+[benchmark] close_memory_confusion_fusion: ok (0.849s)
+[benchmark] running classical_clipped_synapses...
+[benchmark] clipped_binary_synapses: ok (1.742s)
+[benchmark] running classical_symmetric_vs_asymmetric_dynamics...
+[benchmark] symmetric_vs_asymmetric_random_dynamics: ok (11.439s)
+[benchmark] running classical_familiarity_overload...
+[benchmark] familiarity_recognition_overload: ok (49.731s)
+[benchmark] artifacts:
+  - summary_json: C:\Users\ali_z\ANU AI\tensorized_hopfield\hopfield_1982_reproduction\benchmark_summary.json
+  - records_jsonl: C:\Users\ali_z\ANU AI\tensorized_hopfield\hopfield_1982_reproduction\benchmark_records.jsonl
+  - metrics_csv: C:\Users\ali_z\ANU AI\tensorized_hopfield\hopfield_1982_reproduction\benchmark_metrics.csv
+  - report_md: C:\Users\ali_z\ANU AI\tensorized_hopfield\hopfield_1982_reproduction\benchmark_report.md
+  - plot_classical_basin: C:\Users\ali_z\ANU AI\tensorized_hopfield\hopfield_1982_reproduction\classical_basin_curve.png
+[benchmark] completed: ok=7 skipped=0 failed=0
+{
+  "elapsed_s": 232.8174787000171,
+  "failed": 0,
+  "ok": 7,
+  "paths": {
+    "metrics_csv": "C:\\Users\\ali_z\\ANU AI\\tensorized_hopfield\\hopfield_1982_reproduction\\benchmark_metrics.csv",
+    "plot_classical_basin": "C:\\Users\\ali_z\\ANU AI\\tensorized_hopfield\\hopfield_1982_reproduction\\classical_basin_curve.png",
+    "records_jsonl": "C:\\Users\\ali_z\\ANU AI\\tensorized_hopfield\\hopfield_1982_reproduction\\benchmark_records.jsonl",
+    "report_md": "C:\\Users\\ali_z\\ANU AI\\tensorized_hopfield\\hopfield_1982_reproduction\\benchmark_report.md",
+    "summary_json": "C:\\Users\\ali_z\\ANU AI\\tensorized_hopfield\\hopfield_1982_reproduction\\benchmark_summary.json"
+  },
+  "records": 7,
+  "skipped": 0,
+  "version": "hopfield-benchmark-v1.0-production"
+}
+
+C:\Users\ali_z\ANU AI\tensorized_hopfield>

@@ -1,0 +1,1073 @@
+{
+  "config": {
+    "classical_basin_N": 30,
+    "classical_basin_P": 5,
+    "classical_basin_distances": [
+      0,
+      2,
+      5,
+      8
+    ],
+    "classical_close_N": 100,
+    "classical_close_P": 8,
+    "classical_close_distances": [
+      20,
+      10
+    ],
+    "classical_familiarity_N": 100,
+    "classical_familiarity_P": 120,
+    "classical_memory_N": 100,
+    "classical_memory_loads": [
+      3,
+      5
+    ],
+    "classical_repeats": 2,
+    "fail_fast": false,
+    "modern_beta": 1.0,
+    "modern_dims": [
+      12,
+      20
+    ],
+    "modern_load_factors": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "modern_noise_fraction": 0.05,
+    "modern_radius_k": 1.0,
+    "modern_repeats": 2,
+    "output_dir": "smoke_out",
+    "plots": false,
+    "profile": "smoke",
+    "seed": 2027,
+    "suite": "all",
+    "tensorized_associative_dim": 16,
+    "tensorized_dim": 32,
+    "tensorized_memory_size": 48,
+    "tensorized_tt_max_bond_dim": 16,
+    "trials": 12,
+    "verbose": true
+  },
+  "elapsed_s": 2.2358893999480642,
+  "ended_at": "2026-07-01T23:25:37+0200",
+  "environment": {
+    "benchmark_version": "hopfield-benchmark-v1.0-production",
+    "cwd": "C:\\Users\\ali_z\\ANU AI\\tensorized_hopfield",
+    "hebbian_status": {
+      "available": true,
+      "module": "C:\\Users\\ali_z\\ANU AI\\tensorized_hopfield\\hebbian.py",
+      "version": "hebbian-hlop-v1.1-production"
+    },
+    "hopfield_status": {
+      "available": true,
+      "cupy": true,
+      "module": "C:\\Users\\ali_z\\ANU AI\\tensorized_hopfield\\hopfield.py",
+      "numpy": "1.26.4",
+      "public_api": [
+        "HOPFIELD_VERSION",
+        "HOPFIELD_NPZ_FORMAT",
+        "CLASSICAL_HOPFIELD_NPZ_FORMAT",
+        "ModernHopfieldConfig",
+        "HopfieldRetrievalResult",
+        "HopfieldDiagnostics",
+        "HopfieldCompressionReport",
+        "HopfieldSeparationStats",
+        "ClassicalHopfieldConfig",
+        "ClassicalHopfieldResult",
+        "ClassicalHopfieldDiagnostics",
+        "TensorizedModernHopfield",
+        "ClassicalHopfieldNetwork",
+        "HopfieldAssociationLayer",
+        "HopfieldPoolingLayer",
+        "HopfieldPrototypeLayer",
+        "AkkuratHopfieldConfig",
+        "AkkuratHopfieldStepResult",
+        "AkkuratHopfieldRuntime",
+        "HybridRuntimeHopfieldAugmentor",
+        "build_hopfield_runtime",
+        "build_from_hybrid_config",
+        "attach_hopfield_as_atom_runtime",
+        "build_hopfield_augmentor_for_hybrid_runtime",
+        "generate_binary_patterns",
+        "corrupt_binary_patterns",
+        "hamming_distance",
+        "nearest_pattern_indices",
+        "hopfield_status",
+        "tensor_network_status",
+        "configure_paths"
+      ],
+      "python": "3.12.4",
+      "tn": {
+        "available": true,
+        "backend_status": {
+          "cupy": {
+            "available": true,
+            "version": "13.6.0"
+          },
+          "numpy": {
+            "available": true,
+            "version": "1.26.4"
+          },
+          "scipy": {
+            "available": true,
+            "svd_backend": "scipy.linalg.svd",
+            "version": null
+          }
+        },
+        "has_tensor_train": true,
+        "module": "C:\\Users\\ali_z\\ANU AI\\tensorized_hopfield\\tn.py",
+        "version": "tensor-network-runtime-v1.1-production"
+      },
+      "version": "tensorized-hopfield-v1.1-production"
+    },
+    "numpy": "1.26.4",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.4",
+    "script": "C:\\Users\\ali_z\\ANU AI\\tensorized_hopfield\\hopfield_benchmark.py",
+    "tn_status": {
+      "cupy": {
+        "available": true,
+        "version": "13.6.0"
+      },
+      "numpy": {
+        "available": true,
+        "version": "1.26.4"
+      },
+      "scipy": {
+        "available": true,
+        "svd_backend": "scipy.linalg.svd",
+        "version": null
+      }
+    }
+  },
+  "records": [
+    {
+      "elapsed_s": 0.05126619996735826,
+      "error": null,
+      "metrics": {
+        "rows": [
+          {
+            "N": 100,
+            "P": 3,
+            "bit_error_rate_ci95": 0.0,
+            "bit_error_rate_mean": 0.0,
+            "convergence_rate_mean": 1.0,
+            "exact_recall_rate_ci95": 0.0,
+            "exact_recall_rate_mean": 1.0,
+            "load_alpha": 0.03,
+            "mean_sweeps": 1.0
+          },
+          {
+            "N": 100,
+            "P": 5,
+            "bit_error_rate_ci95": 0.0,
+            "bit_error_rate_mean": 0.0,
+            "convergence_rate_mean": 1.0,
+            "exact_recall_rate_ci95": 0.0,
+            "exact_recall_rate_mean": 1.0,
+            "load_alpha": 0.05,
+            "mean_sweeps": 1.0
+          }
+        ]
+      },
+      "name": "memory_stability_1982_fig2_like",
+      "notes": [
+        "Starts exactly at each stored pattern and measures whether the pattern is a stable attractor.",
+        "This is the direct binary analogue of the original paper's N=100, n=5/10/15 stability experiment."
+      ],
+      "parameters": {
+        "N": 100,
+        "loads": [
+          3,
+          5
+        ],
+        "repeats": 2,
+        "update": "asynchronous random sweeps"
+      },
+      "seed": 327105566,
+      "status": "ok",
+      "suite": "classical"
+    },
+    {
+      "elapsed_s": 0.1478732000105083,
+      "error": null,
+      "metrics": {
+        "rows": [
+          {
+            "N": 30,
+            "P": 5,
+            "corruption_distance": 0,
+            "exact_original_success_rate": 0.9583333333333334,
+            "mean_bit_error_to_original": 0.001388888888888889,
+            "mean_sweeps": 1.0416666666666667,
+            "nearest_memory_success_ci95": 0.0,
+            "nearest_memory_success_rate": 1.0,
+            "trials": 24
+          },
+          {
+            "N": 30,
+            "P": 5,
+            "corruption_distance": 2,
+            "exact_original_success_rate": 1.0,
+            "mean_bit_error_to_original": 0.0,
+            "mean_sweeps": 2.0,
+            "nearest_memory_success_ci95": 0.0,
+            "nearest_memory_success_rate": 1.0,
+            "trials": 24
+          },
+          {
+            "N": 30,
+            "P": 5,
+            "corruption_distance": 5,
+            "exact_original_success_rate": 0.9583333333333334,
+            "mean_bit_error_to_original": 0.005555555555555556,
+            "mean_sweeps": 2.0833333333333335,
+            "nearest_memory_success_ci95": 0.0,
+            "nearest_memory_success_rate": 1.0,
+            "trials": 24
+          },
+          {
+            "N": 30,
+            "P": 5,
+            "corruption_distance": 8,
+            "exact_original_success_rate": 0.4583333333333333,
+            "mean_bit_error_to_original": 0.11944444444444445,
+            "mean_sweeps": 2.4166666666666665,
+            "nearest_memory_success_ci95": 0.1624804119248202,
+            "nearest_memory_success_rate": 0.7916666666666666,
+            "trials": 24
+          }
+        ]
+      },
+      "name": "basin_of_attraction_corrupted_cues",
+      "notes": [
+        "Measures retrieval to the nearest stored memory from cues at fixed Hamming distance."
+      ],
+      "parameters": {
+        "N": 30,
+        "P": 5,
+        "distances": [
+          0,
+          2,
+          5,
+          8
+        ],
+        "repeats": 2,
+        "trials_per_distance_per_repeat": 12
+      },
+      "seed": 771775842,
+      "status": "ok",
+      "suite": "classical"
+    },
+    {
+      "elapsed_s": 0.04885469999862835,
+      "error": null,
+      "metrics": {
+        "assigned_complement_rate": 0.2916666666666667,
+        "assigned_stored_rate": 0.2916666666666667,
+        "assigned_total_rate": 0.5833333333333334,
+        "mean_sweeps": 2.8333333333333335,
+        "near_assigned_rate": 0.125,
+        "near_radius": 3,
+        "spurious_rate": 0.2916666666666667,
+        "total_trials": 24
+      },
+      "name": "random_start_attractor_classification",
+      "notes": [
+        "Classifies fixed points reached from iid random starts as stored, complement, near, or spurious."
+      ],
+      "parameters": {
+        "N": 30,
+        "P": 5,
+        "repeats": 2,
+        "trials_per_repeat": 12
+      },
+      "seed": 1775464770,
+      "status": "ok",
+      "suite": "classical"
+    },
+    {
+      "elapsed_s": 0.05926830001408234,
+      "error": null,
+      "metrics": {
+        "rows": [
+          {
+            "N": 100,
+            "P": 8,
+            "both_exactly_stable_rate": 0.5,
+            "fused_or_complement_fused_rate": 0.5,
+            "mean_pair_displacement_bits": 5.0,
+            "one_or_both_unstable_rate": 0.5,
+            "pair_hamming_distance": 20,
+            "repeats": 2
+          },
+          {
+            "N": 100,
+            "P": 8,
+            "both_exactly_stable_rate": 0.0,
+            "fused_or_complement_fused_rate": 0.5,
+            "mean_pair_displacement_bits": 4.0,
+            "one_or_both_unstable_rate": 1.0,
+            "pair_hamming_distance": 10,
+            "repeats": 2
+          }
+        ]
+      },
+      "name": "close_memory_confusion_fusion",
+      "notes": [
+        "Stores one close pair plus random distractors and measures whether the two minima remain distinct."
+      ],
+      "parameters": {
+        "N": 100,
+        "P": 8,
+        "pair_distances": [
+          20,
+          10
+        ]
+      },
+      "seed": 779324172,
+      "status": "ok",
+      "suite": "classical"
+    },
+    {
+      "elapsed_s": 0.16610939998645335,
+      "error": null,
+      "metrics": {
+        "rows": [
+          {
+            "N": 100,
+            "P": 9,
+            "bit_error_rate_ci95": 0.10562222222222221,
+            "bit_error_rate_mean": 0.058333333333333334,
+            "exact_recall_rate_ci95": 0.21777777777777774,
+            "exact_recall_rate_mean": 0.6666666666666667,
+            "mode": "clipped_pm1"
+          },
+          {
+            "N": 100,
+            "P": 12,
+            "bit_error_rate_ci95": 0.00245,
+            "bit_error_rate_mean": 0.00125,
+            "exact_recall_rate_ci95": 0.08166666666666669,
+            "exact_recall_rate_mean": 0.9583333333333333,
+            "mode": "ordinary"
+          }
+        ]
+      },
+      "name": "clipped_binary_synapses",
+      "notes": [
+        "Compares sign-clipped synapses at P=9 to ordinary Hebbian synapses at P=12."
+      ],
+      "parameters": {
+        "N": 100,
+        "repeats": 2
+      },
+      "seed": 2043375274,
+      "status": "ok",
+      "suite": "classical"
+    },
+    {
+      "elapsed_s": 0.04541069996776059,
+      "error": null,
+      "metrics": {
+        "rows": [
+          {
+            "N": 30,
+            "cycle_rate": 0.0,
+            "fixed_rate": 1.0,
+            "mean_cycle_length_nonfixed": 0.0,
+            "mean_sweeps": 3.5416666666666665,
+            "mode": "symmetric",
+            "trials": 24,
+            "unresolved_rate": 0.0
+          },
+          {
+            "N": 30,
+            "cycle_rate": 0.0,
+            "fixed_rate": 0.0,
+            "mean_cycle_length_nonfixed": 0.0,
+            "mean_sweeps": 50.0,
+            "mode": "asymmetric",
+            "trials": 24,
+            "unresolved_rate": 1.0
+          }
+        ]
+      },
+      "name": "symmetric_vs_asymmetric_random_dynamics",
+      "notes": [
+        "Symmetric recurrent weights should converge; asymmetric weights may enter cycles or unresolved wandering."
+      ],
+      "parameters": {
+        "N": 30,
+        "repeats": 2,
+        "trials_per_repeat": 12
+      },
+      "seed": 656808835,
+      "status": "ok",
+      "suite": "classical"
+    },
+    {
+      "elapsed_s": 0.18806150002637878,
+      "error": null,
+      "metrics": {
+        "N": 100,
+        "P": 120,
+        "familiar_first_sweep_flip_fraction_ci95": 0.014898876120762796,
+        "familiar_first_sweep_flip_fraction_mean": 0.20708333333333337,
+        "flip_fraction_dprime": 4.626052403804176,
+        "flip_fraction_gap_unfamiliar_minus_familiar": 0.18249999999999997,
+        "overload_factor_vs_0_2N": 6.0,
+        "short_run_exact_stability_rate_mean": 0.0,
+        "unfamiliar_first_sweep_flip_fraction_ci95": 0.016621070600978307,
+        "unfamiliar_first_sweep_flip_fraction_mean": 0.38958333333333334
+      },
+      "name": "familiarity_recognition_overload",
+      "notes": [
+        "Overloaded network test: exact memories need not be stable, but familiar starts should produce lower early update rates."
+      ],
+      "parameters": {
+        "N": 100,
+        "P": 120,
+        "repeats": 2
+      },
+      "seed": 1624321797,
+      "status": "ok",
+      "suite": "classical"
+    },
+    {
+      "elapsed_s": 0.001660600013565272,
+      "error": null,
+      "metrics": {
+        "associative_dim": 16,
+        "input_dim": 32,
+        "max_abs_attention_error": 0.0,
+        "max_abs_output_error": 0.0,
+        "memory_size": 48,
+        "query_count": 6,
+        "relative_output_error": 0.0
+      },
+      "name": "attention_equivalence_direct_softmax_qkv",
+      "notes": [
+        "Verifies that TensorizedModernHopfield association is numerically identical to softmax(beta QK^T)V."
+      ],
+      "parameters": {
+        "beta": 0.25,
+        "num_updates": 1,
+        "use_projections": true
+      },
+      "seed": 543310869,
+      "status": "ok",
+      "suite": "modern"
+    },
+    {
+      "elapsed_s": 0.004886000009719282,
+      "error": null,
+      "metrics": {
+        "rows": [
+          {
+            "N_patterns": 6,
+            "beta": 1.0,
+            "d": 12,
+            "load_factor_N_over_d": 0.5,
+            "mean_attention_entropy": 0.06703967151085218,
+            "mean_effective_patterns": 1.0791918360927384,
+            "mean_l2_retrieval_error": 0.03841150151474375,
+            "mean_min_separation": 4.962616133873718,
+            "one_update_argmax_accuracy_ci95": 0.0,
+            "one_update_argmax_accuracy_mean": 1.0,
+            "radius": 3.3166247903554,
+            "repeats": 2
+          },
+          {
+            "N_patterns": 12,
+            "beta": 1.0,
+            "d": 12,
+            "load_factor_N_over_d": 1.0,
+            "mean_attention_entropy": 0.06432977989153674,
+            "mean_effective_patterns": 1.068912964033543,
+            "mean_l2_retrieval_error": 0.029660565318607092,
+            "mean_min_separation": 3.851931937790679,
+            "one_update_argmax_accuracy_ci95": 0.0,
+            "one_update_argmax_accuracy_mean": 1.0,
+            "radius": 3.3166247903554,
+            "repeats": 2
+          },
+          {
+            "N_patterns": 24,
+            "beta": 1.0,
+            "d": 12,
+            "load_factor_N_over_d": 2.0,
+            "mean_attention_entropy": 0.06593041614282522,
+            "mean_effective_patterns": 1.0689526361372743,
+            "mean_l2_retrieval_error": 0.023990980431392153,
+            "mean_min_separation": 4.170929097247051,
+            "one_update_argmax_accuracy_ci95": 0.0,
+            "one_update_argmax_accuracy_mean": 1.0,
+            "radius": 3.3166247903554,
+            "repeats": 2
+          },
+          {
+            "N_patterns": 10,
+            "beta": 1.0,
+            "d": 20,
+            "load_factor_N_over_d": 0.5,
+            "mean_attention_entropy": 0.00032447754534738497,
+            "mean_effective_patterns": 1.0003246229386296,
+            "mean_l2_retrieval_error": 0.00011412849000937447,
+            "mean_min_separation": 9.667671319416668,
+            "one_update_argmax_accuracy_ci95": 0.0,
+            "one_update_argmax_accuracy_mean": 1.0,
+            "radius": 4.358898943540674,
+            "repeats": 2
+          },
+          {
+            "N_patterns": 20,
+            "beta": 1.0,
+            "d": 20,
+            "load_factor_N_over_d": 1.0,
+            "mean_attention_entropy": 0.003032610674944065,
+            "mean_effective_patterns": 1.0030941036940986,
+            "mean_l2_retrieval_error": 0.0015305594908564338,
+            "mean_min_separation": 6.621391631947699,
+            "one_update_argmax_accuracy_ci95": 0.0,
+            "one_update_argmax_accuracy_mean": 1.0,
+            "radius": 4.358898943540674,
+            "repeats": 2
+          },
+          {
+            "N_patterns": 40,
+            "beta": 1.0,
+            "d": 20,
+            "load_factor_N_over_d": 2.0,
+            "mean_attention_entropy": 0.0011903780634600286,
+            "mean_effective_patterns": 1.0011927597972121,
+            "mean_l2_retrieval_error": 0.0004272248203306098,
+            "mean_min_separation": 7.298601310006188,
+            "one_update_argmax_accuracy_ci95": 0.0,
+            "one_update_argmax_accuracy_mean": 1.0,
+            "radius": 4.358898943540674,
+            "repeats": 2
+          }
+        ]
+      },
+      "name": "one_update_retrieval_capacity_sweep",
+      "notes": [
+        "Tests one-update retrieval from noisy queries on random sphere patterns."
+      ],
+      "parameters": {
+        "beta": 1.0,
+        "dims": [
+          12,
+          20
+        ],
+        "load_factors": [
+          0.5,
+          1.0,
+          2.0
+        ],
+        "noise_fraction": 0.05,
+        "radius_k": 1.0,
+        "repeats": 2
+      },
+      "seed": 977615036,
+      "status": "ok",
+      "suite": "modern"
+    },
+    {
+      "elapsed_s": 0.0028046999941579998,
+      "error": null,
+      "metrics": {
+        "rows": [
+          {
+            "N_patterns": 16,
+            "argmax_accuracy_mean": 1.0,
+            "beta": 1.0,
+            "d": 20,
+            "mean_error_pattern0": 3.054217988526785e-05,
+            "mean_error_pattern1": 1.8772104188500176e-06,
+            "mean_pair_separation": 12.6229948960172,
+            "pair_fusion_rate": 0.0,
+            "target_pair_cosine": 0.0,
+            "target_pair_l2_distance": 6.164414002968978
+          },
+          {
+            "N_patterns": 16,
+            "argmax_accuracy_mean": 1.0,
+            "beta": 1.0,
+            "d": 20,
+            "mean_error_pattern0": 0.00022177439701139153,
+            "mean_error_pattern1": 0.0002563271386164706,
+            "mean_pair_separation": 11.735954754202087,
+            "pair_fusion_rate": 0.0,
+            "target_pair_cosine": 0.25,
+            "target_pair_l2_distance": 5.338539126015656
+          },
+          {
+            "N_patterns": 16,
+            "argmax_accuracy_mean": 1.0,
+            "beta": 1.0,
+            "d": 20,
+            "mean_error_pattern0": 0.0003290492390656076,
+            "mean_error_pattern1": 0.00048277847061552583,
+            "mean_pair_separation": 9.5,
+            "pair_fusion_rate": 0.0,
+            "target_pair_cosine": 0.5,
+            "target_pair_l2_distance": 4.358898943540674
+          },
+          {
+            "N_patterns": 16,
+            "argmax_accuracy_mean": 1.0,
+            "beta": 1.0,
+            "d": 20,
+            "mean_error_pattern0": 0.02643728963968745,
+            "mean_error_pattern1": 0.026450064117479098,
+            "mean_pair_separation": 4.750000000000001,
+            "pair_fusion_rate": 0.0,
+            "target_pair_cosine": 0.75,
+            "target_pair_l2_distance": 3.082207001484489
+          },
+          {
+            "N_patterns": 16,
+            "argmax_accuracy_mean": 1.0,
+            "beta": 1.0,
+            "d": 20,
+            "mean_error_pattern0": 0.2536463790576724,
+            "mean_error_pattern1": 0.25365452064372684,
+            "mean_pair_separation": 1.8999999999999968,
+            "pair_fusion_rate": 0.0,
+            "target_pair_cosine": 0.9,
+            "target_pair_l2_distance": 1.9493588689617927
+          }
+        ]
+      },
+      "name": "separation_dependent_retrieval_error",
+      "notes": [
+        "Constructs a controlled close pair and measures modern Hopfield confusion as separation shrinks."
+      ],
+      "parameters": {
+        "beta": 1.0,
+        "d": 20,
+        "radius": 4.358898943540674,
+        "repeats": 2
+      },
+      "seed": 1067891954,
+      "status": "ok",
+      "suite": "modern"
+    },
+    {
+      "elapsed_s": 0.0010135999764315784,
+      "error": null,
+      "metrics": {
+        "N_patterns": 32,
+        "cluster_size": 8,
+        "d": 20,
+        "rows": [
+          {
+            "argmax_cluster": 1,
+            "argmax_index": 8,
+            "attention_entropy": 3.4653439389333744,
+            "beta": 0.01,
+            "cluster_masses": [
+              0.24562007994855306,
+              0.2570241554156707,
+              0.2565176864504772,
+              0.24083807818529915
+            ],
+            "effective_patterns": 31.987459614126355,
+            "largest_cluster_mass": 0.2570241554156707,
+            "max_attention": 0.03219276452389714,
+            "regime": "global_averaging_low_beta"
+          },
+          {
+            "argmax_cluster": 0,
+            "argmax_index": 6,
+            "attention_entropy": 2.2730017735204227,
+            "beta": 0.25,
+            "cluster_masses": [
+              0.962391985681454,
+              0.012025557180440676,
+              0.003761521973304139,
+              0.02182093516480113
+            ],
+            "effective_patterns": 9.708499835616177,
+            "largest_cluster_mass": 0.962391985681454,
+            "max_attention": 0.1266958635532672,
+            "regime": "metastable_cluster_medium_beta"
+          },
+          {
+            "argmax_cluster": 0,
+            "argmax_index": 6,
+            "attention_entropy": 2.065747565238931,
+            "beta": 1.0,
+            "cluster_masses": [
+              0.9999996542839245,
+              1.8039126333737255e-08,
+              2.7061366287057556e-10,
+              3.274063355072607e-07
+            ],
+            "effective_patterns": 7.891194876175255,
+            "largest_cluster_mass": 0.9999996542839245,
+            "max_attention": 0.15087013033751379,
+            "regime": "single_pattern_high_beta"
+          }
+        ]
+      },
+      "name": "global_metastable_single_pattern_regimes",
+      "notes": [
+        "Demonstrates global averaging, cluster/metastable averaging, and single-pattern retrieval by changing beta and query location."
+      ],
+      "parameters": {
+        "cluster_size": 8,
+        "n_clusters": 4,
+        "radius": 4.358898943540674
+      },
+      "seed": 1010761713,
+      "status": "ok",
+      "suite": "modern"
+    },
+    {
+      "elapsed_s": 0.006835600011982024,
+      "error": null,
+      "metrics": {
+        "compression_summary": {
+          "dense_parameter_count": 3584,
+          "reports": {
+            "k": {
+              "bond_ranks": [
+                16
+              ],
+              "compression_ratio": 0.6666666666666666,
+              "dense_parameters": 512,
+              "dense_shape": [
+                16,
+                32
+              ],
+              "error": null,
+              "input_dims": [
+                4,
+                8
+              ],
+              "output_dims": [
+                4,
+                4
+              ],
+              "projection": "k",
+              "relative_fro_error": 2.3569473502031477e-15,
+              "status": "ok",
+              "tt_parameters": 768
+            },
+            "q": {
+              "bond_ranks": [
+                16
+              ],
+              "compression_ratio": 0.6666666666666666,
+              "dense_parameters": 512,
+              "dense_shape": [
+                16,
+                32
+              ],
+              "error": null,
+              "input_dims": [
+                4,
+                8
+              ],
+              "output_dims": [
+                4,
+                4
+              ],
+              "projection": "q",
+              "relative_fro_error": 1.9592265425531518e-15,
+              "status": "ok",
+              "tt_parameters": 768
+            },
+            "v": {
+              "bond_ranks": [
+                16
+              ],
+              "compression_ratio": 0.8,
+              "dense_parameters": 1024,
+              "dense_shape": [
+                32,
+                32
+              ],
+              "error": null,
+              "input_dims": [
+                4,
+                8
+              ],
+              "output_dims": [
+                4,
+                8
+              ],
+              "projection": "v",
+              "relative_fro_error": 2.6121351829291e-15,
+              "status": "ok",
+              "tt_parameters": 1280
+            }
+          },
+          "tt_attached": true,
+          "tt_parameter_count": 4352
+        },
+        "dense_parameter_count": 3584,
+        "max_abs_output_error": 3.83026943495679e-15,
+        "projection_reports": {
+          "k": {
+            "bond_ranks": [
+              16
+            ],
+            "compression_ratio": 0.6666666666666666,
+            "dense_parameters": 512,
+            "dense_shape": [
+              16,
+              32
+            ],
+            "error": null,
+            "input_dims": [
+              4,
+              8
+            ],
+            "output_dims": [
+              4,
+              4
+            ],
+            "projection": "k",
+            "relative_fro_error": 2.3569473502031477e-15,
+            "status": "ok",
+            "tt_parameters": 768
+          },
+          "q": {
+            "bond_ranks": [
+              16
+            ],
+            "compression_ratio": 0.6666666666666666,
+            "dense_parameters": 512,
+            "dense_shape": [
+              16,
+              32
+            ],
+            "error": null,
+            "input_dims": [
+              4,
+              8
+            ],
+            "output_dims": [
+              4,
+              4
+            ],
+            "projection": "q",
+            "relative_fro_error": 1.9592265425531518e-15,
+            "status": "ok",
+            "tt_parameters": 768
+          },
+          "v": {
+            "bond_ranks": [
+              16
+            ],
+            "compression_ratio": 0.8,
+            "dense_parameters": 1024,
+            "dense_shape": [
+              32,
+              32
+            ],
+            "error": null,
+            "input_dims": [
+              4,
+              8
+            ],
+            "output_dims": [
+              4,
+              8
+            ],
+            "projection": "v",
+            "relative_fro_error": 2.6121351829291e-15,
+            "status": "ok",
+            "tt_parameters": 1280
+          }
+        },
+        "relative_output_error": 3.633044883694212e-15,
+        "tt_parameter_count": 4352
+      },
+      "name": "dense_vs_tensortrain_consistency",
+      "notes": [
+        "Compresses Q/K/V projections into TensorTrain form and compares retrieval with dense projections."
+      ],
+      "parameters": {
+        "associative_dim": 16,
+        "input_dim": 32,
+        "memory_size": 48,
+        "queries": 12,
+        "tt_energy_tol": 0.999999,
+        "tt_max_bond_dim": 16
+      },
+      "seed": 1166853753,
+      "status": "ok",
+      "suite": "tensorized"
+    },
+    {
+      "elapsed_s": 1.4295542999752797,
+      "error": null,
+      "metrics": {
+        "rows": [
+          {
+            "N": 100,
+            "P": 3,
+            "classical_exact_success_rate": 1.0,
+            "classical_mean_bit_error": 0.0,
+            "corruption_distance": 0,
+            "delta_modern_minus_classical": 0.0,
+            "modern_mean_bit_error": 0.0,
+            "modern_one_update_exact_success_rate": 1.0,
+            "trials": 24
+          },
+          {
+            "N": 100,
+            "P": 3,
+            "classical_exact_success_rate": 1.0,
+            "classical_mean_bit_error": 0.0,
+            "corruption_distance": 5,
+            "delta_modern_minus_classical": 0.0,
+            "modern_mean_bit_error": 0.0,
+            "modern_one_update_exact_success_rate": 1.0,
+            "trials": 24
+          },
+          {
+            "N": 100,
+            "P": 3,
+            "classical_exact_success_rate": 1.0,
+            "classical_mean_bit_error": 0.0,
+            "corruption_distance": 10,
+            "delta_modern_minus_classical": 0.0,
+            "modern_mean_bit_error": 0.0,
+            "modern_one_update_exact_success_rate": 1.0,
+            "trials": 24
+          },
+          {
+            "N": 100,
+            "P": 3,
+            "classical_exact_success_rate": 1.0,
+            "classical_mean_bit_error": 0.0,
+            "corruption_distance": 15,
+            "delta_modern_minus_classical": 0.0,
+            "modern_mean_bit_error": 0.0,
+            "modern_one_update_exact_success_rate": 1.0,
+            "trials": 24
+          },
+          {
+            "N": 100,
+            "P": 3,
+            "classical_exact_success_rate": 1.0,
+            "classical_mean_bit_error": 0.0,
+            "corruption_distance": 20,
+            "delta_modern_minus_classical": 0.0,
+            "modern_mean_bit_error": 0.0,
+            "modern_one_update_exact_success_rate": 1.0,
+            "trials": 24
+          },
+          {
+            "N": 100,
+            "P": 3,
+            "classical_exact_success_rate": 1.0,
+            "classical_mean_bit_error": 0.0,
+            "corruption_distance": 25,
+            "delta_modern_minus_classical": 0.0,
+            "modern_mean_bit_error": 0.0,
+            "modern_one_update_exact_success_rate": 1.0,
+            "trials": 24
+          },
+          {
+            "N": 100,
+            "P": 5,
+            "classical_exact_success_rate": 1.0,
+            "classical_mean_bit_error": 0.0,
+            "corruption_distance": 0,
+            "delta_modern_minus_classical": 0.0,
+            "modern_mean_bit_error": 0.0,
+            "modern_one_update_exact_success_rate": 1.0,
+            "trials": 24
+          },
+          {
+            "N": 100,
+            "P": 5,
+            "classical_exact_success_rate": 1.0,
+            "classical_mean_bit_error": 0.0,
+            "corruption_distance": 5,
+            "delta_modern_minus_classical": 0.0,
+            "modern_mean_bit_error": 0.0,
+            "modern_one_update_exact_success_rate": 1.0,
+            "trials": 24
+          },
+          {
+            "N": 100,
+            "P": 5,
+            "classical_exact_success_rate": 1.0,
+            "classical_mean_bit_error": 0.0,
+            "corruption_distance": 10,
+            "delta_modern_minus_classical": 0.0,
+            "modern_mean_bit_error": 0.0,
+            "modern_one_update_exact_success_rate": 1.0,
+            "trials": 24
+          },
+          {
+            "N": 100,
+            "P": 5,
+            "classical_exact_success_rate": 1.0,
+            "classical_mean_bit_error": 0.0,
+            "corruption_distance": 15,
+            "delta_modern_minus_classical": 0.0,
+            "modern_mean_bit_error": 0.0,
+            "modern_one_update_exact_success_rate": 1.0,
+            "trials": 24
+          },
+          {
+            "N": 100,
+            "P": 5,
+            "classical_exact_success_rate": 1.0,
+            "classical_mean_bit_error": 0.0,
+            "corruption_distance": 20,
+            "delta_modern_minus_classical": 0.0,
+            "modern_mean_bit_error": 0.0,
+            "modern_one_update_exact_success_rate": 1.0,
+            "trials": 24
+          },
+          {
+            "N": 100,
+            "P": 5,
+            "classical_exact_success_rate": 1.0,
+            "classical_mean_bit_error": 0.0,
+            "corruption_distance": 25,
+            "delta_modern_minus_classical": 0.0,
+            "modern_mean_bit_error": 0.0,
+            "modern_one_update_exact_success_rate": 1.0,
+            "trials": 24
+          }
+        ]
+      },
+      "name": "modern_tensorized_identity_vs_classical_binary_cues",
+      "notes": [
+        "Uses identical binary memories and corrupted cues.",
+        "Modern identity-projection Hopfield is scored by thresholding its one-update continuous output."
+      ],
+      "parameters": {
+        "N": 100,
+        "beta_modern": 1.0,
+        "distances": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "loads": [
+          3,
+          5
+        ]
+      },
+      "seed": 254711023,
+      "status": "ok",
+      "suite": "comparison"
+    }
+  ],
+  "started_at": "2026-07-01T23:25:35+0200",
+  "version": "hopfield-benchmark-v1.0-production"
+}
